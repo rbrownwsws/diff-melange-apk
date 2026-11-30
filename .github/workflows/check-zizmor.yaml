@@ -13,6 +13,6 @@ permissions: {}
 jobs:
   zizmor:
     name: Run zizmor
-    uses: rbrownwsws/actions-workflows/.github/workflows/check-zizmor.yaml@06b4fadb81ca7c86a3a89deb9f4ffab03e1cb1a9 # v1.0.5
+    uses: rbrownwsws/actions-workflows/.github/workflows/check-zizmor.yaml@6f17a8b613a3f1b32b059cf9fb67abaa92e08543 # v1.0.6
     permissions:
       security-events: write  # to upload results to GitHub Advanced Security
