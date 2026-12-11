@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.18](https://github.com/rbrownwsws/diff-melange-apk/compare/v1.1.17...v1.1.18) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#55](https://github.com/rbrownwsws/diff-melange-apk/issues/55)) ([7b8070c](https://github.com/rbrownwsws/diff-melange-apk/commit/7b8070cad8c32e2ac3da306089a1e0e6e2b82cf2))
+* **deps:** update dependency python to v3.15.3 ([#56](https://github.com/rbrownwsws/diff-melange-apk/issues/56)) ([6075051](https://github.com/rbrownwsws/diff-melange-apk/commit/60750512743894356f96d8dc02d8dd41d825bdbd))
+* **deps:** update dependency uv to v0.13.14 ([#54](https://github.com/rbrownwsws/diff-melange-apk/issues/54)) ([18986fb](https://github.com/rbrownwsws/diff-melange-apk/commit/18986fbf593f943ac0a4c5257052500cf0d58967))
+
 ## [1.1.17](https://github.com/rbrownwsws/diff-melange-apk/compare/v1.1.16...v1.1.17) (2026-11-30)
 
 
