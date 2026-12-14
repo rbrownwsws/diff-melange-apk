@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.19](https://github.com/rbrownwsws/diff-melange-apk/compare/v1.1.18...v1.1.19) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency uv to v0.13.15 ([#58](https://github.com/rbrownwsws/diff-melange-apk/issues/58)) ([649e081](https://github.com/rbrownwsws/diff-melange-apk/commit/649e081edbbfac9084c830d33fb3200556ac0e20))
+
 ## [1.1.18](https://github.com/rbrownwsws/diff-melange-apk/compare/v1.1.17...v1.1.18) (2026-12-11)
 
 
